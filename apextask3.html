@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Advanced Styling and JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Quiz and Jokes webpage</h1>
+    <p></p>
+  </header>
+
+<div class="container">
+  <main class="grid">
+
+  <section class="task">
+    <h2> Interactive Quiz on HTML</h2>
+    <div id="quiz-container">
+      <p id="question-text"></p>
+      <div id="options"></div>
+      <p id="quiz-feedback"></p>
+      <button id="next-button" onclick="nextQuestion()">Next</button>
+    </div>
+  </section>
+
+  <section class="task">
+    <h2> API Data Fetch</h2>
+    <button onclick="fetchJoke()">Get Random Joke</button>
+    <p id="joke">Loading joke.......</p>
+  </section>
+  </main>
+</div>  
+
+  <footer>
+    <p>© 2025 NITIN SHARMA. <a href="https://www.linkedin.com/in/nitin-sharma-960982332?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">|linkedin|</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
